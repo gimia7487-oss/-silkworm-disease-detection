@@ -1,0 +1,41 @@
+# Local API configuration; publish only the placeholder template.
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Python caches and virtual environments.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Personal runtime history and generated QR images stay on this computer.
+/log.txt
+*.log
+/output/*
+!/output/.gitkeep
+
+# Existing local image has no documented source; do not publish it.
+/test.png
+
+# Editor, OS, and temporary files.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.orig
+*~
